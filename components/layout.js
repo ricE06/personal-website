@@ -13,7 +13,7 @@ export default function Layout({ children, pageName }) {
     const linkStyles = {
         home: makeStyle('home'),
         research: makeStyle('research'),
-        projects: makeStyle('projects'),
+        music: makeStyle('acapella'),
         classes: makeStyle('classes'),
         resume: makeStyle('resume'),
     }
@@ -32,9 +32,9 @@ export default function Layout({ children, pageName }) {
                             |
                             <Link href='/research'> <span className={linkStyles.research}>research</span> </Link>
                             |
-                            <Link href='/projects'> <span className={linkStyles.projects}>projects</span> </Link>
-                            |
                             <Link href='/mit'> <span className={linkStyles.classes}>classes</span> </Link>
+                            |
+                            <Link href='/acapella'> <span className={linkStyles.music}>music</span> </Link>
                             |
                             <Link href='/resume.pdf'> <span className={linkStyles.resume}>resume</span></Link>
                         </p>

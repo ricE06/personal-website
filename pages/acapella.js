@@ -104,10 +104,27 @@ const arrangements = [
     quote: "Let your mind start a journey through a strange new world...",
     semester: "F26",
     semesterOrder: 4,
-    lastUpdated: "09/20/26",
+    lastUpdated: "11/08/26",
     links: [
       { label: "View the arrangement", href: "/acapella/the-music-of-the-night.pdf" },
       { label: "download the Musescore", href: "/acapella/the-music-of-the-night.mscz" },
+    ],
+  },
+  {
+    title: "Rainbow Connection",
+    artist: "Paul Williams, Kenneth Ascher",
+    arranger: "Eric Zhan",
+    difficulty: "beg/int",
+    parts: "SATB",
+    length: "3m05s",
+    quote: "Someday we'll find it, the rainbow connection...",
+    text: "In loving memory of Michelle Liang",
+    semester: "F26",
+    semesterOrder: 4,
+    lastUpdated: "12/10/26",
+    links: [
+      { label: "View the arrangement", href: "/acapella/rainbow-connection.pdf" },
+      { label: "download the Musescore", href: "/acapella/rainbow-connection.mscz" },
     ],
   },
 ];
@@ -170,7 +187,7 @@ export default function Acapella() {
       <div className='space-y-10'>
         <Section header=''>
           <p>
-            Here I plan to host arrangements I write for Next Sing (or any other acapella groups in the future).
+            Here, I host arrangements I write for Next Sing (or any other acapella groups in the future).
             If you are part of my group, the version of the score posted here is <i>always</i> the most up to date version
             (i.e. the "correct" one).
           </p>
@@ -224,6 +241,7 @@ export default function Acapella() {
                               <div><span className='text-gray-500'>Length: </span>{arr.length}</div>
                             </div>
                             <p className='text-sm italic text-gray-500 pt-1'>"{arr.quote}"</p>
+                            <p className='text-sm text-gray-500 pt-1'>{arr.text}</p>
                             <div className='flex flex-wrap gap-3 pt-1 text-sm'>
                               {arr.links.map((link, i) => (
                                 <span key={link.href}>

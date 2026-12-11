@@ -14,6 +14,17 @@ export default function Home() {
       </div>
       <Section header=''>
         <p>
+        <b> Fall 2026 </b>
+          <ul>
+            <li> - 6.2050: Digital Systems Laboratory I </li>
+            <li> - 6.5210: Advanced Algorithms </li>
+            <li> - 6.7810: Algortihms for Inference </li>
+            <li> - 21G.109: Chinese III (Streamlined) </li>
+            <li> - 21M.385: Interactive Music Systems </li>
+          </ul>
+        </p>
+
+        <p>
         <b> Spring 2026 </b>
           <ul>
             <li> - 6.1060: Software Performance Engineering - A</li>

@@ -43,73 +43,13 @@ export default function Home() {
           You can 
           <Link href='/resume.pdf'> <ba>find my resume here</ba></Link>.
         </p>
-      </Section>
-
-      <Section header='Research + UROP'>
         <p>
-          I'm currently working with FutureTech at MIT's Computer Science and Artificial
-          Intelligence Lab (CSAIL) with the AlgoWiki project. The project aims to  
-          benchmark the progress of theoretical algorithms of intractable problems through time.
-          I am developing an automated pipeline to parse, analyze, and validate all of the data
-          the project has collected so far (mostly asymptotic runtimes of algorithms). 
-        </p>
-        <p>
-          In spring semester, I worked with the Quantum Nanostructures and Nanofabrication
-          (QNN) lab on superconducting devices before I pivoted more toward theoretical 
-          computer science. Before that, I participated in MIT PRIMES in high school,
-          a program where high schoolers conduct pure math research over the course of a full year
-          with a mentor; we're currently in the process of publishing that paper! 
-          You can find more complete descriptions about all of my prior research experience 
-          <Link href='/research'> <ba>in the 'Research' tab</ba></Link>.
+        I also write acapella arrangements, which you 
+        can <Link href='/acapella'><ba>find here</ba></Link>.
         </p>
       </Section>
 
-      <Section header='Project Highlight'>
-    
-      <p>
-        I like making things! My largest and most impactful active project (to date)
-        is definitely 
-        <Link href='https://mitmapit.org'> <ba>MapIT</ba></Link>
-        , a campus map containing floor plans of all 40,000
-        rooms and corridors at MIT to help students find classrooms and offices.
-        I worked on it with my peers in AppDev@MIT
-        (where I am currently co-president); development begun one year ago
-        but mostly picked up over summer. It was my first
-        introduction to using computer vision, a challenge in managing a larger codebase
-        with design patterns,
-        and an exercise in handling huge amounts of data. I also managed 
-        the full deployment process and learned a lot setting up our CI/CD pipeline.
-        It currently has several hundred active users (all MIT students).
-      </p>
-      <div className='flex flex-row justify-center'>
-        <Image
-          priority
-          src="/images/mapit.png"
-          className='border border-1 border-gray-400'
-          width={400}
-          height={300}
-          alt="A screenshot of MapIT"
-        />
-      </div>
-      <p> 
-        You can find all of my past projects
-        <Link href='/projects'> <ba>in the 'Projects' tab</ba></Link>.
-      </p>
-      </Section>
-
-      <Section header='Other Fun Things'>
-
-      <p>
-        I like music and solving puzzles! I'm currently an act lead for 
-        Next Sing at MIT (an acapella group) <span>and </span> 
-        <Link href='/acapella'><ba>write arrangements</ba></Link>.
-        I'm also an avid fan of puzzle hunts (writing puzzles for them
-        on occasion), and I serve as the 
-        webmaster for the MIT Puzzle Club.
-      </p>
-
-      </Section>
-	  </div>
+    </div>
     </div>
     </Layout>
   );

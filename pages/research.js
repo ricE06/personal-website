@@ -14,9 +14,19 @@ export default function Home() {
         <h1 className='text-4xl font-bold'>Research Experience</h1>
       </div>
       <div className='space-y-10'>
-        <Section header='UROP - Summer/Fall 2025'>
+        <Section header='(UROP) Spring 2026 - Present'>
           <p>
-            I'm currently working with FutureTech at MIT's Computer Science and Artificial
+            I'm currently working with the Robust Robotics Group at MIT CSAIL
+            studying intelligent exploration algorithms for robots learning 
+            real world environments, which can often be modeled as discrete 
+            stochastic systems with hidden (unobservable) state.
+            I am developing new algorithms to learn these systems that require fewer samples
+            by intelligently selecting actions for the agent to take.
+          </p>
+        </Section>
+        <Section header='(UROP) Summer/Fall 2025'>
+          <p>
+            I'm worked with FutureTech at MIT's Computer Science and Artificial
             Intelligence Lab (CSAIL) with the AlgoWiki project. The project aims to  
             benchmark the progress of theoretical algorithms of intractable problems through time.
             I am developing an automated pipeline to parse, analyze, and validate all of the data
@@ -24,7 +34,7 @@ export default function Home() {
           </p>
         </Section>
 
-        <Section header='UROP - Spring 2025'>
+        <Section header='(UROP) Spring 2025'>
           <p>
             I worked with the Quantum Nanostructures and Nanofabrication Laboratory (QNN)
             at MIT's Research Lab of Electronics (RLE). My work focused on 
